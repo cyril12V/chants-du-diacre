@@ -1,0 +1,1 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return u}});var t=r(d[0]),n=r(d[1]),c=r(d[2]),o=r(d[3]);function u(){const{connecte:u,role:f}=(0,n.useEtat)();return(0,o.jsx)(t.Redirect,{href:u?c.ACCUEIL[f]:'/connexion'})}},793,[801,804,809,6]);
